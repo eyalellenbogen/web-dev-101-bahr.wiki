@@ -1,0 +1,4 @@
+Welcome to the web-dev-101-Bahr wiki!
+console.log("hello world");
+document.getElementById('hello world');
+### ### 
